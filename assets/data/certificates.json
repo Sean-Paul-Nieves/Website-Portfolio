@@ -6,10 +6,16 @@
         "imgPath": "../certificates-badges/IT Specialist - Python.png"
     },
     {
-        "title": "Cisco Certified Support Technician Networking (CCST Networking) - Lifetime",
+        "title": "Cisco Certified Support Technician (CCST) Networking - Lifetime",
         "date":"Feb 2025",
         "publicURL":"https://www.credly.com/badges/de60992f-eebc-43a5-8348-0efcfd884075/linked_in_profile",
         "imgPath": "../certificates-badges/Cisco Certified Support Technician Networking (CCST Networking) - Lifetime.webp"
+    },
+    {
+        "title": "Cisco Certified Support Technician (CCST) Cybersecurity",
+        "date":"Nov 2026",
+        "publicURL":"https://www.credly.com/badges/dd5ba657-cf12-4781-9c48-2f6dfa7f77af/public_url",
+        "imgPath": "../certificates-badges/Cisco Certified Support Technician Cybersecurity.webp"
     },
     {
         "title": "Career Essentials in GitHub Professional Certificate",
